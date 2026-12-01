@@ -57,7 +57,7 @@ I build structured databases, reliable REST APIs, and automation workflows—mos
 ### Currently Exploring
 
 * **Linux Server Administration:** Breaking and fixing my own local server so production stays safe.
-* **Advanced Databases:** Query optimization, schema design, and scalable data workflows.
+* **Advanced Databases:** Query optimization, scalable data workflows.
 
 ---
 
