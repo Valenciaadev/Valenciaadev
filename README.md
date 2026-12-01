@@ -1,7 +1,7 @@
 # Manuel Valencia Antonio
 
 **Software Engineering Student | Backend Development, REST APIs & Databases**  
-Manzanillo, Colima, Mexico · Universidad de Colima (FIE)
+Manzanillo, Colima, Mexico · Universidad de Colima | Facultad de Ingeniería Electromecánica
 
 I build structured databases, reliable REST APIs, and automation workflows—mostly so neither I nor anyone else has to do the same manual process twice. My work sits primarily on the backend, connecting real-world operations (from customs logistics to automated hydroponics) with clean, maintainable software.
 
@@ -32,7 +32,7 @@ I build structured databases, reliable REST APIs, and automation workflows—mos
 
 ---
 
-### Selected Projects
+### Projects
 
 * **HydroBox Ecosystem** — [Desktop (Linux)](https://github.com/Valenciaadev/HydroponicSystem) · [Web & REST API](https://github.com/Valenciaadev/HydroBoxWeb) · [Mobile](https://github.com/Alexis-Dev3loper/HydroBox)  
   Multiplatform precision-agriculture system for autonomous monitoring and remote control of hydroponic crops. Built authentication, database architecture, background processes, recovery mode, REST API, reporting tools, internal chat, and mobile API integration.
